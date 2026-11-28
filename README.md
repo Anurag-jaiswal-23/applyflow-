@@ -1,16 +1,32 @@
-# React + Vite
+# ApplyFlow 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Take control of your job search.**
 
-Currently, two official plugins are available:
+ApplyFlow is a full-stack job application management platform designed to help job seekers organize their job search in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The platform enables users to manage job applications, track application statuses, monitor interview progress, schedule follow-ups, and visualize their job search performance through an interactive dashboard.
 
-## React Compiler
+### 🎯 Project Goal
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Build a practical, production-ready job application management system using the MERN stack while solving a real-world problem faced by job seekers.
 
-## Expanding the Oxlint configuration
+### 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Frontend: React, JavaScript, CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- Tools: Git, GitHub, Postman
+
+### ✨ Planned Features
+
+- Application management
+- Interactive dashboard
+- Application status tracking
+- Interview tracking
+- Follow-up reminders
+- Job search analytics
+- User authentication
+
+### 🚀 Project Status
+
+Currently under development. New features and improvements will be added incrementally.
